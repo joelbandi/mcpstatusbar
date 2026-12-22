@@ -1,0 +1,13 @@
+{
+  "name": "mcpstatusbar",
+  "description": "Claude Code mod: live status of your 3 most-used MCP servers under the prompt",
+  "owner": {
+    "name": "joelbandi"
+  },
+  "plugins": [
+    {
+      "name": "mcp-status-band",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mcp-status-band",
+  "version": "0.1.0",
+  "description": "A status line entry under the prompt showing the connection status of your 3 most-used MCP servers",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "joelbandi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/joelbandi/mcpstatusbar"
+}
